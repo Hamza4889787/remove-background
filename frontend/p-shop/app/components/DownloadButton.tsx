@@ -42,7 +42,7 @@ export default function DownloadButton({
       onClick={handlePaidDownload}
       disabled={!hdImageUrl}
     >
-      Download HD – ${price}
+      Download HD – {price}
     </Button>
   );
 }
